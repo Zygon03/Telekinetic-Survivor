@@ -1,0 +1,75 @@
+ea4bc82a6ad023ab7ee23ee620429895
+::res://::1742529739
+default_bus_layout.tres::AudioBusLayout::419929432617026569::1742418463::0::1::::<><>::
+Dev_Notes.txt::TextFile::-1::1742525208::0::1::::<><>::
+icon.svg::CompressedTexture2D::5367510630564056286::1742418463::1742529739::1::::<><>::
+base_theme.tres::Theme::686536264222052281::1742525208::0::1::::<><>::
+::res://assets/::1742525474
+::res://assets/Fonts/::1742525477
+::res://assets/Fonts/beguild-font/::1742529750
+Beguild-DY3e9.ttf::FontFile::7475057582976699128::1737466348::1742531780::1::::<><>::
+info.txt::TextFile::-1::1737466348::0::1::::<><>::
+::res://assets/Fonts/beguild-font/misc/::1742525377
+Readme.txt::TextFile::-1::1737466348::0::1::::<><>::
+::res://assets/Fonts/choco-rolls-font/::1742529750
+ChocoRolls-BL3Ed.ttf::FontFile::3478923620374392632::1737478860::1742531780::1::::<><>::
+info.txt::TextFile::-1::1737478860::0::1::::<><>::
+::res://assets/Fonts/choco-rolls-font/misc/::1742525377
+Readme.txt::TextFile::-1::1737478860::0::1::::<><>::
+::res://assets/Fonts/moonlit-flow-font/::1742529750
+info.txt::TextFile::-1::1739575198::0::1::::<><>::
+MoonlitFlow-WprBO.ttf::FontFile::8482443145601467846::1739575198::1742531780::1::::<><>::
+MoonlitFlowItalic-aY5mg.ttf::FontFile::924404679930407962::1739575198::1742531780::1::::<><>::
+::res://assets/Fonts/moonlit-flow-font/misc/::1742525377
+License-456b.txt::TextFile::-1::1739575198::0::1::::<><>::
+::res://assets/Fonts/playbrush-font/::1742529750
+info.txt::TextFile::-1::1737738336::0::1::::<><>::
+Playbrush-8Oy0M.ttf::FontFile::4762025761364324568::1737738336::1742531780::1::::<><>::
+::res://assets/Fonts/playbrush-font/misc/::1742525377
+Readme.txt::TextFile::-1::1737738336::0::1::::<><>::
+::res://assets/Fonts/ponari-font/::1742529750
+info.txt::TextFile::-1::1729455488::0::1::::<><>::
+Ponari-Jpw1j.ttf::FontFile::3116510985763103298::1729455488::1742531780::1::::<><>::
+Ponari-V4dmZ.otf::FontFile::5479563003596758833::1729455488::1742531780::1::::<><>::
+::res://assets/Fonts/ponari-font/misc/::1742525377
+More Info-e228.txt::TextFile::-1::1729455488::0::1::::<><>::
+::res://assets/Fonts/shiny-bright-font/::1742529750
+info.txt::TextFile::-1::1737738624::0::1::::<><>::
+ShinyBright-YqGmq.ttf::FontFile::6379147823926197042::1737738624::1742531780::1::::<><>::
+::res://assets/Fonts/shiny-bright-font/misc/::1742525377
+Readme.txt::TextFile::-1::1737738624::0::1::::<><>::
+::res://assets/Music/::1742529739
+mythica.mp3::AudioStreamMP3::1774190460082856146::1742418466::1742529739::1::::<><>::
+::res://autoloads/::1742529149
+GameManager.gd::GDScript::-1::1742418466::0::1::::<>Node<>::
+SaveManager.gd::GDScript::-1::1742418466::0::1::::<>Node<>::
+SettingsDataContainer.gd::GDScript::-1::1742508482::0::1::::<>Node<>::
+SettingsSignalBus.gd::GDScript::-1::1742418466::0::1::::<>Node<>::
+SignalBus.gd::GDScript::-1::1742418466::0::1::::<>Node<>::
+::res://Main Game/::1742529536
+main_game.gd::GDScript::-1::1742418465::0::1::::<>Node2D<>::
+main_game.tscn::PackedScene::2885807382025444966::1742529536::0::1::::<><>::res://Main Game/main_game.gd
+::res://Main Menu/::1742529739
+main_menu.gd::GDScript::-1::1742418463::0::1::::MainMenu<>Control<>::
+main_menu.tscn::PackedScene::2880029586316265635::1742525208::0::1::::<><>::res://Main Menu/main_menu.gd<>uid://dfgy00vycb4wh::::res://Main Menu/main_menu_background.png<>uid://j1tffw6xles4::::res://base_theme.tres<>uid://cob2064ejv74k::::res://Main Menu/Settings/settings_menu.tscn<>uid://0jowmi4sobp7::::res://assets/Music/mythica.mp3
+main_menu_background.png::CompressedTexture2D::7524095735085684047::1742418463::1742529739::1::::<><>::
+::res://Main Menu/Settings/::1742529724
+options_display_button.tscn::PackedScene::95760244262182739::1742529536::0::1::::<><>::
+settings_menu.gd::GDScript::-1::1742519484::0::1::::SettingsMenu<>Control<>::
+settings_menu.tscn::PackedScene::5759235232942846812::1742529724::0::1::::<><>::res://Main Menu/Settings/settings_menu.gd<>uid://01fvbngtq751::::res://Main Menu/Settings/Settings_Tab_Container.tscn
+settings_tab_container.gd::GDScript::-1::1742418463::0::1::::SettingsTabContainer<>Control<>::
+Settings_Tab_Container.tscn::PackedScene::1808736072096676294::1742529724::0::1::::<><>::res://Main Menu/Settings/settings_tab_container.gd<>uid://v6dwtde66ilo::::res://Main Menu/Settings/Controls/hotkey_rebind_button.tscn<>uid://c7m0sf4fy4tph::::res://Main Menu/Settings/Display/window_mode_button.tscn<>uid://7f6ljrb736g8::::res://Main Menu/Settings/Sounds/audio_setting_slider.tscn<>uid://doy6vxtah54ir::::res://Main Menu/Settings/Display/resolution_mode_button.tscn
+::res://Main Menu/Settings/Controls/::1742529536
+hotkey_rebind_button.gd::GDScript::-1::1742508599::0::1::::HotkeyRebindButton<>Control<>::
+hotkey_rebind_button.tscn::PackedScene::1538183868021202380::1742529536::0::1::::<><>::res://Main Menu/Settings/Controls/hotkey_rebind_button.gd
+PlayerKeybindResource.gd::GDScript::-1::1742519483::0::1::::PlayerKeybindResource<>Resource<>::
+PlayerKeybindDefault.tres::Resource/PlayerKeybindResource::8193345984310728955::1742529536::0::1::::<><>::res://Main Menu/Settings/Controls/PlayerKeybindResource.gd
+::res://Main Menu/Settings/Display/::1742529536
+options_display_button.tscn::PackedScene::95760244262182739::1742435114::0::1::::<><>::
+resolution_mode_button.gd::GDScript::-1::1742422618::0::1::::<>Control<>::
+resolution_mode_button.tscn::PackedScene::8193371893955858869::1742529536::0::1::::<><>::uid://bmnfl04eaitn::::res://Main Menu/Settings/options_display_button.tscn<>res://Main Menu/Settings/Display/resolution_mode_button.gd
+window_mode_button.gd::GDScript::-1::1742418463::0::1::::<>Control<>::
+window_mode_button.tscn::PackedScene::7045207273637895705::1742529536::0::1::::<><>::uid://bmnfl04eaitn::::res://Main Menu/Settings/options_display_button.tscn<>res://Main Menu/Settings/Display/window_mode_button.gd
+::res://Main Menu/Settings/Sounds/::1742529536
+audio_setting_slider.gd::GDScript::-1::1742418463::0::1::::<>Control<>::
+audio_setting_slider.tscn::PackedScene::2258267254757210537::1742529536::0::1::::<><>::res://Main Menu/Settings/Sounds/audio_setting_slider.gd

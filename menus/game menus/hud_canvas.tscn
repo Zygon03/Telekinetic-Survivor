@@ -1,0 +1,123 @@
+[gd_scene load_steps=4 format=3 uid="uid://deoesc0cil781"]
+
+[ext_resource type="Script" uid="uid://b80ng6746hjgw" path="res://menus/game menus/hud_canvas.gd" id="1_l25al"]
+[ext_resource type="PackedScene" uid="uid://o38xssplfdyl" path="res://agents/gear/ui/item_info_panel.tscn" id="2_udwhb"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_l25al"]
+bg_color = Color(0.6, 0.6, 0.0980392, 1)
+
+[node name="HUD_Canvas" type="CanvasLayer"]
+script = ExtResource("1_l25al")
+
+[node name="MainMarginContainer" type="MarginContainer" parent="."]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="MainRegions" type="VBoxContainer" parent="MainMarginContainer"]
+layout_mode = 2
+
+[node name="TopBar" type="HBoxContainer" parent="MainMarginContainer/MainRegions"]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="Middle" type="HBoxContainer" parent="MainMarginContainer/MainRegions"]
+layout_mode = 2
+size_flags_vertical = 3
+size_flags_stretch_ratio = 15.0
+
+[node name="LeftMid" type="VBoxContainer" parent="MainMarginContainer/MainRegions/Middle"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="PlayArea" type="VBoxContainer" parent="MainMarginContainer/MainRegions/Middle"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_stretch_ratio = 15.0
+
+[node name="RightMid" type="VBoxContainer" parent="MainMarginContainer/MainRegions/Middle"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="BottomBar" type="HBoxContainer" parent="MainMarginContainer/MainRegions"]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="Level_XP_Container" type="HBoxContainer" parent="MainMarginContainer/MainRegions/BottomBar"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="Player_Level" type="Label" parent="MainMarginContainer/MainRegions/BottomBar/Level_XP_Container"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(64, 0)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 8
+
+[node name="Level_Up_Button_Container" type="Control" parent="MainMarginContainer/MainRegions/BottomBar/Level_XP_Container"]
+custom_minimum_size = Vector2(64, 0)
+layout_mode = 2
+
+[node name="Level_Up_Button" type="Button" parent="MainMarginContainer/MainRegions/BottomBar/Level_XP_Container/Level_Up_Button_Container"]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -36.0
+grow_horizontal = 2
+grow_vertical = 0
+text = "+"
+
+[node name="XP_ProgressBar" type="ProgressBar" parent="MainMarginContainer/MainRegions/BottomBar/Level_XP_Container"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 8)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 8
+size_flags_stretch_ratio = 8.0
+theme_override_styles/fill = SubResource("StyleBoxFlat_l25al")
+show_percentage = false
+
+[node name="ItemInfo_MarginContainer" type="MarginContainer" parent="."]
+unique_name_in_owner = true
+visible = false
+modulate = Color(1, 1, 1, 0.470588)
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -432.0
+offset_bottom = 632.0
+grow_horizontal = 0
+
+[node name="VBoxContainer" type="VBoxContainer" parent="ItemInfo_MarginContainer"]
+layout_mode = 2
+
+[node name="ItemInfoPanel" parent="ItemInfo_MarginContainer/VBoxContainer" instance=ExtResource("2_udwhb")]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="CycleLabelContainer" type="Control" parent="ItemInfo_MarginContainer/VBoxContainer"]
+custom_minimum_size = Vector2(0, 36)
+layout_mode = 2
+
+[node name="ItemCycleHint" type="Label" parent="ItemInfo_MarginContainer/VBoxContainer/CycleLabelContainer"]
+unique_name_in_owner = true
+visible = false
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -204.0
+offset_top = -18.5
+offset_right = 204.0
+offset_bottom = 18.5
+grow_horizontal = 2
+grow_vertical = 2
+text = "Tab to cycle items"

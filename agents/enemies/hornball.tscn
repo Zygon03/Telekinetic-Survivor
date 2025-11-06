@@ -1,0 +1,185 @@
+[gd_scene load_steps=11 format=3 uid="uid://biphc7783kqs3"]
+
+[ext_resource type="PackedScene" uid="uid://bu8tap7btan26" path="res://agents/enemies/base_enemy.tscn" id="1_lwxuu"]
+[ext_resource type="Texture2D" uid="uid://bqmxiiq6xhgkx" path="res://assets/Sprites/Enemies/furry walking/merged.png" id="2_8qbun"]
+
+[sub_resource type="Animation" id="Animation_8qbun"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("MainSprite:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [12]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("MainSprite:offset")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_lwxuu"]
+resource_name = "idle"
+loop_mode = 1
+step = 0.166667
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("MainSprite:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.333333, 0.5, 0.833333),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 1,
+"values": [0, 1, 2, 1]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("MainSprite:offset")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.166667, 0.333333, 0.5, 0.666667, 0.833333),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(0, 0), Vector2(4, 4), Vector2(8, 0), Vector2(8, 0), Vector2(4, 4), Vector2(0, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_0a450"]
+resource_name = "move"
+length = 1.00001
+loop_mode = 1
+step = 0.0833333
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("MainSprite:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.0833333, 0.166667, 0.25, 0.333333, 0.416667, 0.5, 0.583333, 0.666667, 0.75, 0.833333, 0.916667),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 1,
+"values": [12, 11, 10, 9, 7, 6, 5, 4, 3, 2, 1, 0]
+}
+
+[sub_resource type="Animation" id="Animation_8d0sr"]
+resource_name = "spawn"
+length = 1.75
+step = 0.125
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("SpawnAuraSprite:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.125, 0.25, 0.375, 0.5, 0.625, 0.75, 0.875, 1, 1.125, 1.25, 1.375, 1.5, 1.625),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 1,
+"values": [10, 11, 12, 13, 14, 15, 16, 10, 11, 12, 13, 14, 15, 16]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("MainSprite:modulate")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 1.375, 1.75),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Color(0, 0, 0, 0), Color(0, 0, 0, 1), Color(1, 1, 1, 1)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("SpawnAuraSprite:modulate")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 0.375, 1.375, 1.75),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1), Color(1, 1, 1, 1), Color(1, 1, 1, 0)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("ShadowSprite:modulate")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0, 1.375, 1.75),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1), Color(1, 1, 1, 1)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_8d0sr"]
+_data = {
+&"RESET": SubResource("Animation_8qbun"),
+&"idle": SubResource("Animation_lwxuu"),
+&"move": SubResource("Animation_0a450"),
+&"spawn": SubResource("Animation_8d0sr")
+}
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_lwxuu"]
+radius = 44.0
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_8qbun"]
+radius = 36.0139
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_0a450"]
+radius = 31.0
+
+[node name="Hornball" instance=ExtResource("1_lwxuu")]
+base_max_health = 90.0
+base_speed = 7000.0
+base_damage = 8.0
+
+[node name="AnimationPlayer" parent="." index="0"]
+libraries = {
+&"": SubResource("AnimationLibrary_8d0sr")
+}
+autoplay = "idle"
+
+[node name="ShadowSprite" parent="." index="1"]
+position = Vector2(2, 37)
+scale = Vector2(0.311594, 0.311594)
+
+[node name="MainSprite" parent="." index="3"]
+position = Vector2(2, 0)
+scale = Vector2(0.151685, 0.151685)
+texture = ExtResource("2_8qbun")
+hframes = 13
+frame = 12
+
+[node name="Label" parent="." index="4"]
+text = "Hornball"
+
+[node name="Hurtbox" parent="Hurtbox_Area2D" index="0"]
+position = Vector2(-1, 6)
+shape = SubResource("CircleShape2D_lwxuu")
+
+[node name="Collisionbox" parent="." index="8"]
+position = Vector2(0, 7)
+shape = SubResource("CircleShape2D_8qbun")
+
+[node name="Hitbox" parent="Hitbox_Area2D" index="0"]
+position = Vector2(0, 7)
+shape = SubResource("CircleShape2D_0a450")

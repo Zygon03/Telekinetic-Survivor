@@ -1,0 +1,19 @@
+[gd_scene load_steps=3 format=3 uid="uid://bgh7mho7c8pd6"]
+
+[ext_resource type="Script" uid="uid://dw4edjtqomxox" path="res://agents/projectiles/base_projectile.gd" id="1_v68pr"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_v68pr"]
+
+[node name="BaseProjectile" type="Area2D"]
+top_level = true
+collision_layer = 4
+collision_mask = 2
+script = ExtResource("1_v68pr")
+
+[node name="ProjectileSprite" type="Sprite2D" parent="."]
+unique_name_in_owner = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("CircleShape2D_v68pr")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

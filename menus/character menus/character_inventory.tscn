@@ -1,0 +1,34 @@
+[gd_scene load_steps=4 format=3 uid="uid://85ku1geyah25"]
+
+[ext_resource type="Script" uid="uid://fxpvlhayadsw" path="res://menus/character menus/character_inventory.gd" id="1_62jrl"]
+[ext_resource type="PackedScene" uid="uid://ddi071005jty3" path="res://menus/character menus/character_inventory_equipment.tscn" id="2_fauba"]
+[ext_resource type="PackedScene" uid="uid://y6366k51najl" path="res://menus/character menus/character_inventory_item_details.tscn" id="3_0ihmv"]
+
+[node name="CharacterInventory" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 1
+script = ExtResource("1_62jrl")
+
+[node name="HBoxContainer" type="HBoxContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="CharacterInventoryEquipment" parent="HBoxContainer" instance=ExtResource("2_fauba")]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="CharacterInventoryItemDetails" parent="HBoxContainer" instance=ExtResource("3_0ihmv")]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+mouse_filter = 1

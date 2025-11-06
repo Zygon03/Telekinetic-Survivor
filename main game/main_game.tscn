@@ -1,0 +1,46 @@
+[gd_scene load_steps=8 format=3 uid="uid://bhd53c2sm8ook"]
+
+[ext_resource type="Script" uid="uid://dbm6yynspmtrh" path="res://main game/main_game.gd" id="1_qcspf"]
+[ext_resource type="PackedScene" uid="uid://jnari2d65egy" path="res://agents/player_character.tscn" id="2_ldqcb"]
+[ext_resource type="PackedScene" uid="uid://cepepve4vd6g" path="res://main game/levels/sand_level.tscn" id="2_npliu"]
+[ext_resource type="PackedScene" uid="uid://deoesc0cil781" path="res://menus/game menus/hud_canvas.tscn" id="4_41nqe"]
+[ext_resource type="PackedScene" uid="uid://dqb1goodn16f" path="res://menus/game menus/options_menu.tscn" id="16_llmvm"]
+[ext_resource type="PackedScene" uid="uid://blr2nakkwavg6" path="res://menus/character menus/character_menu.tscn" id="17_lqem0"]
+[ext_resource type="PackedScene" uid="uid://b8h1rlix63ed2" path="res://menus/game menus/death_screen.tscn" id="18_lqem0"]
+
+[node name="MainGame" type="Node2D"]
+process_mode = 1
+y_sort_enabled = true
+script = ExtResource("1_qcspf")
+
+[node name="SandLevel" parent="." instance=ExtResource("2_npliu")]
+script = ExtResource("1_qcspf")
+
+[node name="PlayerCharacter" parent="." instance=ExtResource("2_ldqcb")]
+unique_name_in_owner = true
+position = Vector2(862, 523)
+
+[node name="HUD_Canvas" parent="PlayerCharacter" instance=ExtResource("4_41nqe")]
+unique_name_in_owner = true
+
+[node name="CharacterMenu" parent="PlayerCharacter" instance=ExtResource("17_lqem0")]
+unique_name_in_owner = true
+process_mode = 2
+visible = false
+
+[node name="OptionsMenu" parent="PlayerCharacter" instance=ExtResource("16_llmvm")]
+unique_name_in_owner = true
+process_mode = 2
+visible = false
+
+[node name="DeathScreen" parent="PlayerCharacter" instance=ExtResource("18_lqem0")]
+unique_name_in_owner = true
+process_mode = 2
+
+[node name="EnemySpawnTimer" type="Timer" parent="."]
+unique_name_in_owner = true
+wait_time = 3.0
+autostart = true
+
+[node name="RoundTimer" type="Timer" parent="."]
+unique_name_in_owner = true

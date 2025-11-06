@@ -1,0 +1,191 @@
+[gd_scene load_steps=10 format=3 uid="uid://dx2tmr0uynnid"]
+
+[ext_resource type="PackedScene" uid="uid://bu8tap7btan26" path="res://agents/enemies/base_enemy.tscn" id="1_tsm3x"]
+[ext_resource type="Texture2D" uid="uid://bu42rvri8hkbn" path="res://assets/Sprites/Enemies/blue-bat-monster-2d-game-asset-character_zip/bluebat_png/merged.png" id="2_7r84n"]
+
+[sub_resource type="Animation" id="Animation_7r84n"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("MainSprite:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [10]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("MainSprite:rotation")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.0]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("MainSprite:position")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(-4, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_tsm3x"]
+resource_name = "idle"
+loop_mode = 1
+step = 0.0909091
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("MainSprite:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.0909091, 0.181818, 0.272727, 0.363636, 0.454545, 0.545455, 0.636364, 0.727273, 0.818182, 0.909091),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 1,
+"values": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("MainSprite:rotation")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.0909091, 0.181818, 0.272727, 0.363636, 0.454545, 0.545455, 0.636364, 0.727273, 0.818182, 0.909091, 1),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [0.0, 0.0349066, 0.0523599, 0.0349066, 0.0, -0.0174533, -0.0523599, -0.0174533, 0.0, 0.0174533, 0.0261799, 0.0]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("MainSprite:position")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 0.0909091, 0.181818, 0.272727, 0.363636, 0.454545, 0.545455, 0.636364, 0.727273, 0.818182, 0.909091, 1),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(-4, 0), Vector2(-4, 1), Vector2(-4, 2), Vector2(-3, 1), Vector2(-2, 0), Vector2(-2, -1), Vector2(-4, -2), Vector2(-3, -2), Vector2(-4, -1), Vector2(-5, 0), Vector2(-4, 1), Vector2(-4, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_xb2p4"]
+resource_name = "spawn"
+length = 1.75
+step = 0.125
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("SpawnAuraSprite:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.125, 0.25, 0.375, 0.5, 0.625, 0.75, 0.875, 1, 1.125, 1.25, 1.375, 1.5, 1.625),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 1,
+"values": [10, 11, 12, 13, 14, 15, 16, 10, 11, 12, 13, 14, 15, 16]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("MainSprite:modulate")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 1.375, 1.75),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Color(0, 0, 0, 0), Color(0, 0, 0, 1), Color(1, 1, 1, 1)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("SpawnAuraSprite:modulate")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 0.375, 1.375, 1.75),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1), Color(1, 1, 1, 1), Color(1, 1, 1, 0)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("ShadowSprite:modulate")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0, 1.375, 1.75),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1), Color(1, 1, 1, 1)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_xb2p4"]
+_data = {
+&"RESET": SubResource("Animation_7r84n"),
+&"idle": SubResource("Animation_tsm3x"),
+&"spawn": SubResource("Animation_xb2p4")
+}
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_tsm3x"]
+radius = 31.0161
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_7r84n"]
+radius = 24.0208
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_xb2p4"]
+radius = 23.0868
+
+[node name="Blubat" instance=ExtResource("1_tsm3x")]
+base_max_health = 70.0
+base_speed = 7500.0
+base_crit_multiplier = 1.8
+base_damage = 13.0
+
+[node name="AnimationPlayer" parent="." index="0"]
+libraries = {
+&"": SubResource("AnimationLibrary_xb2p4")
+}
+autoplay = "idle"
+
+[node name="ShadowSprite" parent="." index="1"]
+position = Vector2(0, 48)
+scale = Vector2(0.234759, 0.247283)
+
+[node name="MainSprite" parent="." index="3"]
+position = Vector2(-4, 0)
+scale = Vector2(0.150641, 0.150641)
+texture = ExtResource("2_7r84n")
+hframes = 11
+frame = 10
+
+[node name="Label" parent="." index="4"]
+text = "Blubat"
+
+[node name="Hurtbox" parent="Hurtbox_Area2D" index="0"]
+position = Vector2(0, 1)
+shape = SubResource("CircleShape2D_tsm3x")
+
+[node name="Collisionbox" parent="." index="8"]
+position = Vector2(0, 2)
+shape = SubResource("CircleShape2D_7r84n")
+
+[node name="Hitbox" parent="Hitbox_Area2D" index="0"]
+position = Vector2(1, 2)
+shape = SubResource("CircleShape2D_xb2p4")

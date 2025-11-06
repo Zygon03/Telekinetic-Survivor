@@ -1,0 +1,20 @@
+[gd_scene load_steps=4 format=3 uid="uid://dd4cntivncy5f"]
+
+[ext_resource type="PackedScene" uid="uid://bgh7mho7c8pd6" path="res://agents/projectiles/base_projectile.tscn" id="1_psu5s"]
+[ext_resource type="Texture2D" uid="uid://cwpmp8yjvrqkl" path="res://assets/Sprites/beams.png" id="2_m76nk"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_6xbi0"]
+radius = 3.0
+height = 12.0
+
+[node name="BaseProjectile" instance=ExtResource("1_psu5s")]
+
+[node name="ProjectileSprite" parent="." index="0"]
+rotation = 1.5708
+texture = ExtResource("2_m76nk")
+region_enabled = true
+region_rect = Rect2(176.141, 43.4697, 4.89281, 11.9385)
+
+[node name="CollisionShape2D" parent="." index="1"]
+rotation = 1.5708
+shape = SubResource("CapsuleShape2D_6xbi0")

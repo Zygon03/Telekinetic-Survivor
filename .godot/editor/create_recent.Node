@@ -1,0 +1,15 @@
+Control
+Button
+HBoxContainer
+ItemInfoPanel
+Label
+VBoxContainer
+CollisionShape2D
+TextureButton
+CollisionPolygon2D
+Area2D
+Polygon2D
+CharacterInventoryDetails
+CharacterInventoryEquipment
+CharacterPassiveTree
+CharacterInventory

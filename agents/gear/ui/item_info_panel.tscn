@@ -1,0 +1,68 @@
+[gd_scene load_steps=3 format=3 uid="uid://o38xssplfdyl"]
+
+[ext_resource type="Script" uid="uid://dmfcy0kyukavf" path="res://agents/gear/ui/item_info_panel.gd" id="1_e5dhm"]
+[ext_resource type="Texture2D" uid="uid://bw6vdfxbb25in" path="res://icon.svg" id="2_i07ep"]
+
+[node name="ItemInfoPanel" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_e5dhm")
+
+[node name="PanelContainer" type="PanelContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="PanelContainer"]
+layout_mode = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="PanelContainer/MarginContainer"]
+layout_mode = 2
+
+[node name="UpperHBox" type="HBoxContainer" parent="PanelContainer/MarginContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="ImageSpaceholder" type="Control" parent="PanelContainer/MarginContainer/VBoxContainer/UpperHBox"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="ItemImage" type="Sprite2D" parent="PanelContainer/MarginContainer/VBoxContainer/UpperHBox/ImageSpaceholder"]
+unique_name_in_owner = true
+position = Vector2(67, 65)
+texture = ExtResource("2_i07ep")
+
+[node name="ItemInfo" type="VBoxContainer" parent="PanelContainer/MarginContainer/VBoxContainer/UpperHBox"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_stretch_ratio = 1.5
+
+[node name="ItemNameLabel" type="Label" parent="PanelContainer/MarginContainer/VBoxContainer/UpperHBox/ItemInfo"]
+unique_name_in_owner = true
+layout_mode = 2
+text = "Weapon Name"
+
+[node name="ItemTierLabel" type="Label" parent="PanelContainer/MarginContainer/VBoxContainer/UpperHBox/ItemInfo"]
+unique_name_in_owner = true
+layout_mode = 2
+text = "Weapon tier"
+
+[node name="ItemTagsLabel" type="Label" parent="PanelContainer/MarginContainer/VBoxContainer/UpperHBox/ItemInfo"]
+unique_name_in_owner = true
+layout_mode = 2
+text = "Tags"
+
+[node name="LowerHBox" type="HBoxContainer" parent="PanelContainer/MarginContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="StatsVBox" type="VBoxContainer" parent="PanelContainer/MarginContainer/VBoxContainer/LowerHBox"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 24

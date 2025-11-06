@@ -1,0 +1,186 @@
+[gd_scene load_steps=11 format=3 uid="uid://bpmd21cqtf5c2"]
+
+[ext_resource type="PackedScene" uid="uid://bu8tap7btan26" path="res://agents/enemies/base_enemy.tscn" id="1_ilvoq"]
+[ext_resource type="Texture2D" uid="uid://bh88yjn7hvlhh" path="res://assets/Sprites/Enemies/walking monster sprite sheets/merged.png" id="2_pu38p"]
+
+[sub_resource type="Animation" id="Animation_7wxdb"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("MainSprite:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [15]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("MainSprite:skew")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.0]
+}
+
+[sub_resource type="Animation" id="Animation_ihj7c"]
+resource_name = "idle"
+loop_mode = 1
+step = 0.125
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("MainSprite:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.125, 0.25, 0.375, 0.5, 0.625, 0.75, 0.875),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1),
+"update": 1,
+"values": [15, 14, 13, 12, 11, 10, 9, 8]
+}
+
+[sub_resource type="Animation" id="Animation_wituc"]
+resource_name = "move"
+length = 1.00001
+loop_mode = 1
+step = 0.25
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("MainSprite:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.25, 0.5, 0.8),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 1,
+"values": [3, 2, 1, 0]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("MainSprite:skew")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.241943, 0.51101, 0.768143, 1.00575),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1),
+"update": 0,
+"values": [0.0, 0.0523599, 0.0, 0.0523599, 0.0]
+}
+
+[sub_resource type="Animation" id="Animation_ilvoq"]
+resource_name = "spawn"
+length = 1.75
+step = 0.125
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("SpawnAuraSprite:frame")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.125, 0.25, 0.375, 0.5, 0.625, 0.75, 0.875, 1, 1.125, 1.25, 1.375, 1.5, 1.625),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 1,
+"values": [10, 11, 12, 13, 14, 15, 16, 10, 11, 12, 13, 14, 15, 16]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("MainSprite:modulate")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 1.375, 1.75),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Color(0, 0, 0, 0), Color(0, 0, 0, 1), Color(1, 1, 1, 1)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("SpawnAuraSprite:modulate")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 0.375, 1.375, 1.75),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1), Color(1, 1, 1, 1), Color(1, 1, 1, 0)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("ShadowSprite:modulate")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0, 1.375, 1.75),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1), Color(1, 1, 1, 1)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_b887w"]
+_data = {
+&"RESET": SubResource("Animation_7wxdb"),
+&"idle": SubResource("Animation_ihj7c"),
+&"move": SubResource("Animation_wituc"),
+&"spawn": SubResource("Animation_ilvoq")
+}
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_ihj7c"]
+radius = 45.0999
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_ilvoq"]
+radius = 39.0512
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_pu38p"]
+radius = 31.0
+
+[node name="Angermelon" instance=ExtResource("1_ilvoq")]
+base_max_health = 125.0
+base_speed = 3500.0
+base_damage = 15.0
+
+[node name="AnimationPlayer" parent="." index="0"]
+libraries = {
+&"": SubResource("AnimationLibrary_b887w")
+}
+autoplay = "idle"
+
+[node name="ShadowSprite" parent="." index="1"]
+position = Vector2(0, 42)
+scale = Vector2(0.402174, 0.402174)
+
+[node name="MainSprite" parent="." index="3"]
+scale = Vector2(0.204188, 0.204188)
+texture = ExtResource("2_pu38p")
+hframes = 16
+frame = 15
+
+[node name="Label" parent="." index="4"]
+offset_left = -81.0
+offset_top = -108.0
+offset_right = 82.0
+offset_bottom = -71.0
+text = "Angermelon"
+
+[node name="Hurtbox" parent="Hurtbox_Area2D" index="0"]
+position = Vector2(0, 3)
+shape = SubResource("CircleShape2D_ihj7c")
+
+[node name="Collisionbox" parent="." index="8"]
+shape = SubResource("CircleShape2D_ilvoq")
+
+[node name="Hitbox" parent="Hitbox_Area2D" index="0"]
+shape = SubResource("CircleShape2D_pu38p")

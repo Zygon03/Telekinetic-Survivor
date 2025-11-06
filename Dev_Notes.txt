@@ -1,0 +1,31 @@
+Assets:
+	https://opengameart.org
+	https://kenney.nl
+	https://itch.io/
+	https://www.fontspace.com
+
+
+Pre-release checklist:
+	reset display/window/size/initial_screen to 0
+	do not deploy with remote debug (debug menu)
+
+
+Todo list:
+	res://Main Menu/Settings/Controls/hotkey_rebind_button.gd
+		 keep 'match action_name' section updated with new actions and text labels
+	
+	List of UI preferences to add:
+		Toggle enemy healthbars
+			always, never, damaged
+		Toggle enemy labels
+			always, never, bosses and elites, bosses only
+		Toggle damage numbers
+			self
+				always, never, only crits
+			enemies
+				always, never, only crits
+		Toggle info panel? Shows round time, number of kills, etc
+		Toggle auto-pickup/auto-hide of dropped items
+			always, minimum tier?, never
+	
+	Notify/prevent user when attempting to bind controls to an already bound key

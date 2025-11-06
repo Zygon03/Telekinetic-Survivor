@@ -1,0 +1,264 @@
+[gd_scene load_steps=9 format=3 uid="uid://d1u32iu27pjrx"]
+
+[ext_resource type="Script" uid="uid://b5ojsfnaup11h" path="res://main game/cutscenes/intro_cutscene.gd" id="1_uyfcj"]
+[ext_resource type="PackedScene" uid="uid://30d0l8gqa64e" path="res://agents/enemies/dark_monk.tscn" id="1_vad7f"]
+[ext_resource type="PackedScene" uid="uid://jnari2d65egy" path="res://agents/player_character.tscn" id="2_uyfcj"]
+[ext_resource type="FontFile" uid="uid://deq8du36fpfjk" path="res://assets/Fonts/beguild-font/Beguild-DY3e9.ttf" id="4_qd1rj"]
+
+[sub_resource type="Animation" id="Animation_l0cb6"]
+resource_name = "GameOverText"
+length = 8.0
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("GameOver?/ColorRect/VBoxContainer/Label:visible_characters")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1.5, 2.25, 3, 3.75, 4.5),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1),
+"update": 1,
+"values": [8, 8, 9, 10, 11, 12]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("GameOver?/ColorRect/VBoxContainer/MarginContainer/Button:visible")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(4.83333),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("GameOver?:visible")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("GameOver?/ColorRect/VBoxContainer/MarginContainer/Button:modulate")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(3.13333, 4.83333, 7.9),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 0), Color(1, 1, 1, 1)]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("GameOver?/ColorRect/VBoxContainer/Label:modulate")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0, 1.13333),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 1)]
+}
+
+[sub_resource type="Animation" id="Animation_uyfcj"]
+resource_name = "Intro"
+length = 15.0
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("DarkMonk:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 5.96667),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(-72, 540), Vector2(900, 540)]
+}
+tracks/1/type = "method"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath(".")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(5.96667),
+"transitions": PackedFloat32Array(1),
+"values": [{
+"args": [],
+"method": &"anim_darkmonk_attack"
+}]
+}
+
+[sub_resource type="Animation" id="Animation_qd1rj"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("DarkMonk:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(-72, 540)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("GameOver?/ColorRect/VBoxContainer/Label:visible_characters")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [8]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("GameOver?/ColorRect/VBoxContainer/MarginContainer/Button:visible")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("GameOver?:visible")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("GameOver?/ColorRect/VBoxContainer/MarginContainer/Button:modulate")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 1)]
+}
+tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("GameOver?/ColorRect/VBoxContainer/Label:modulate")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 1)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_qd1rj"]
+_data = {
+&"GameOverText": SubResource("Animation_l0cb6"),
+&"Intro": SubResource("Animation_uyfcj"),
+&"RESET": SubResource("Animation_qd1rj")
+}
+
+[node name="Intro_Cutscene" type="Node2D"]
+script = ExtResource("1_uyfcj")
+
+[node name="DarkMonk" parent="." instance=ExtResource("1_vad7f")]
+unique_name_in_owner = true
+position = Vector2(-72, 540)
+collision_layer = 1
+collision_mask = 1
+is_cutscene = true
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
+unique_name_in_owner = true
+libraries = {
+&"": SubResource("AnimationLibrary_qd1rj")
+}
+
+[node name="PlayerCharacter" parent="." instance=ExtResource("2_uyfcj")]
+unique_name_in_owner = true
+position = Vector2(960, 540)
+
+[node name="Timer" type="Timer" parent="."]
+unique_name_in_owner = true
+wait_time = 3.0
+
+[node name="GameOver?" type="CanvasLayer" parent="."]
+unique_name_in_owner = true
+visible = false
+
+[node name="ColorRect" type="ColorRect" parent="GameOver?"]
+offset_left = -16.0
+offset_top = -12.0
+offset_right = 1951.0
+offset_bottom = 1104.0
+color = Color(0, 0, 0, 0.403922)
+
+[node name="VBoxContainer" type="VBoxContainer" parent="GameOver?/ColorRect"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -67.5
+offset_top = -32.5
+offset_right = 67.5
+offset_bottom = 32.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 64
+
+[node name="Label" type="Label" parent="GameOver?/ColorRect/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+size_flags_stretch_ratio = 4.0
+theme_override_colors/font_color = Color(0.882353, 0, 0, 1)
+theme_override_constants/outline_size = 12
+theme_override_fonts/font = ExtResource("4_qd1rj")
+theme_override_font_sizes/font_size = 128
+text = "You Died...?"
+horizontal_alignment = 1
+vertical_alignment = 1
+visible_characters = 8
+visible_characters_behavior = 1
+visible_ratio = 0.666667
+
+[node name="Control" type="Control" parent="GameOver?/ColorRect/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="MarginContainer" type="MarginContainer" parent="GameOver?/ColorRect/VBoxContainer"]
+custom_minimum_size = Vector2(0, 132)
+layout_mode = 2
+
+[node name="Button" type="Button" parent="GameOver?/ColorRect/VBoxContainer/MarginContainer"]
+visible = false
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+text = "Reconsider..."
+
+[connection signal="pressed" from="GameOver?/ColorRect/VBoxContainer/MarginContainer/Button" to="." method="_on_button_pressed"]

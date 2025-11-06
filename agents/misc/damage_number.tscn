@@ -1,0 +1,21 @@
+[gd_scene load_steps=2 format=3 uid="uid://8ou4o5um73mq"]
+
+[ext_resource type="Script" uid="uid://btyuitephrtdv" path="res://agents/misc/damage_number.gd" id="1_xorxv"]
+
+[node name="DamageNumber" type="Node2D"]
+script = ExtResource("1_xorxv")
+
+[node name="Label" type="Label" parent="."]
+unique_name_in_owner = true
+z_index = 10
+offset_left = 4.0
+offset_top = -39.0
+offset_right = 78.0
+offset_bottom = -2.0
+size_flags_horizontal = 4
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 4
+text = "12345"
+
+[node name="Timer" type="Timer" parent="."]
+unique_name_in_owner = true

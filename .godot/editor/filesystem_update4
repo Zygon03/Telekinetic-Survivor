@@ -1,0 +1,19 @@
+res://menus/character menus/character_menu.tscn
+res://base_theme.tres
+res://menus/main menu/Settings/Controls/PlayerKeybindDefault.tres
+res://resources/wind.gdshader
+res://autoloads/SignalBus.gd
+res://menus/character menus/character_inventory_equipment.tscn
+res://menus/character menus/character_inventory_equipment.gd
+res://menus/character menus/character_menu.gd
+res://agents/player_character.gd
+res://menus/character menus/character_inventory.tscn
+res://main game/main_game.tscn
+res://main game/main_game.gd
+res://main game/levels/sand_level.tscn
+res://menus/character menus/character_inventory_item_details.tscn
+res://menus/character menus/character_inventory_item_details.gd
+res://menus/character menus/character_inventory.gd
+res://menus/game menus/hud_canvas.tscn
+res://agents/gear/ui/item_info_panel.gd
+res://Dev_Notes.txt

@@ -1,0 +1,15 @@
+[gd_scene load_steps=3 format=3 uid="uid://c7m0sf4fy4tph"]
+
+[ext_resource type="PackedScene" uid="uid://bmnfl04eaitn" path="res://menus/main menu/settings/display/options_display_button.tscn" id="1_yyv2n"]
+[ext_resource type="Script" uid="uid://bsr5wcn0j2ous" path="res://menus/main menu/settings/display/window_mode_button.gd" id="2_delg2"]
+
+[node name="Window_Mode_Button" instance=ExtResource("1_yyv2n")]
+anchors_preset = 0
+anchor_right = 0.0
+anchor_bottom = 0.0
+grow_horizontal = 1
+grow_vertical = 1
+script = ExtResource("2_delg2")
+
+[node name="Label" parent="HBoxContainer" index="0"]
+text = "Window Mode"

@@ -1,0 +1,79 @@
+[gd_scene load_steps=3 format=3 uid="uid://dqb1goodn16f"]
+
+[ext_resource type="Script" uid="uid://cethr1wbdqrcb" path="res://menus/game menus/options_menu.gd" id="1_wyyb7"]
+[ext_resource type="PackedScene" uid="uid://cob2064ejv74k" path="res://menus/main menu/settings/settings_menu.tscn" id="2_cet7k"]
+
+[node name="OptionsMenu" type="CanvasLayer"]
+script = ExtResource("1_wyyb7")
+
+[node name="Settings_Menu" parent="." instance=ExtResource("2_cet7k")]
+unique_name_in_owner = true
+visible = false
+
+[node name="OptionsMenuContainer" type="MarginContainer" parent="."]
+unique_name_in_owner = true
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 64
+theme_override_constants/margin_top = 128
+theme_override_constants/margin_right = 64
+theme_override_constants/margin_bottom = 128
+
+[node name="PanelContainer" type="PanelContainer" parent="OptionsMenuContainer"]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+
+[node name="VBoxContainer" type="VBoxContainer" parent="OptionsMenuContainer/PanelContainer"]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+
+[node name="Label" type="Label" parent="OptionsMenuContainer/PanelContainer/VBoxContainer"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 64
+text = "A brief respite..."
+horizontal_alignment = 1
+
+[node name="MarginContainer" type="MarginContainer" parent="OptionsMenuContainer/PanelContainer/VBoxContainer"]
+layout_mode = 2
+theme_override_constants/margin_left = 256
+theme_override_constants/margin_top = 64
+theme_override_constants/margin_right = 256
+theme_override_constants/margin_bottom = 64
+
+[node name="HBoxContainer" type="HBoxContainer" parent="OptionsMenuContainer/PanelContainer/VBoxContainer/MarginContainer"]
+layout_mode = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="OptionsMenuContainer/PanelContainer/VBoxContainer/MarginContainer/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="SettingsButton" type="Button" parent="OptionsMenuContainer/PanelContainer/VBoxContainer/MarginContainer/HBoxContainer/VBoxContainer"]
+unique_name_in_owner = true
+layout_mode = 2
+text = "Settings
+"
+
+[node name="ExitToMainMenuButton" type="Button" parent="OptionsMenuContainer/PanelContainer/VBoxContainer/MarginContainer/HBoxContainer/VBoxContainer"]
+unique_name_in_owner = true
+layout_mode = 2
+text = "Exit To Main Menu"
+
+[node name="ExitGameButton" type="Button" parent="OptionsMenuContainer/PanelContainer/VBoxContainer/MarginContainer/HBoxContainer/VBoxContainer"]
+unique_name_in_owner = true
+layout_mode = 2
+text = "Exit Game"
+
+[node name="Spacer" type="Control" parent="OptionsMenuContainer/PanelContainer/VBoxContainer/MarginContainer/HBoxContainer/VBoxContainer"]
+custom_minimum_size = Vector2(0, 128)
+layout_mode = 2
+
+[node name="BackToGameButton" type="Button" parent="OptionsMenuContainer/PanelContainer/VBoxContainer/MarginContainer/HBoxContainer/VBoxContainer"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_vertical = 4
+text = "Back To Game"

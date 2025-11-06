@@ -1,0 +1,23 @@
+[gd_scene load_steps=4 format=3 uid="uid://duhsesuoewsi5"]
+
+[ext_resource type="PackedScene" uid="uid://dpihk0ndwa0kg" path="res://agents/gear/base_weapon.tscn" id="1_bnw8x"]
+[ext_resource type="Script" uid="uid://c2kndn01nmos6" path="res://agents/gear/base_projectile_weapon.gd" id="2_n5t6g"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_bnw8x"]
+
+[node name="BaseProjectileWeapon" instance=ExtResource("1_bnw8x")]
+script = ExtResource("2_n5t6g")
+targeting_priority = 4
+
+[node name="ProjectileSpawner" type="Marker2D" parent="." index="4"]
+unique_name_in_owner = true
+
+[node name="TargetingArea2D" type="Area2D" parent="." index="5"]
+unique_name_in_owner = true
+collision_layer = 0
+collision_mask = 2
+monitorable = false
+
+[node name="TargetingShape2D" type="CollisionShape2D" parent="TargetingArea2D" index="0"]
+unique_name_in_owner = true
+shape = SubResource("CircleShape2D_bnw8x")

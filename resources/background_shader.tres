@@ -1,0 +1,118 @@
+[gd_resource type="VisualShader" load_steps=11 format=3 uid="uid://cuofrdc7hdryi"]
+
+[sub_resource type="VisualShaderNodeTexture" id="VisualShaderNodeTexture_c2aiq"]
+expanded_output_ports = [0]
+source = 5
+
+[sub_resource type="VisualShaderNodeFloatOp" id="VisualShaderNodeFloatOp_1mqmb"]
+default_input_values = [0, 0.0, 1, 0.4]
+operator = 2
+
+[sub_resource type="VisualShaderNodeVectorOp" id="VisualShaderNodeVectorOp_1q117"]
+operator = 2
+
+[sub_resource type="VisualShaderNodeTexture2DParameter" id="VisualShaderNodeTexture2DParameter_c2aiq"]
+parameter_name = "Noise_param"
+
+[sub_resource type="VisualShaderNodeTexture" id="VisualShaderNodeTexture_m2586"]
+expanded_output_ports = [0]
+source = 5
+
+[sub_resource type="VisualShaderNodeColorParameter" id="VisualShaderNodeColorParameter_c2aiq"]
+parameter_name = "ColorParameter"
+default_value_enabled = true
+
+[sub_resource type="VisualShaderNodeVectorOp" id="VisualShaderNodeVectorOp_c2aiq"]
+operator = 2
+
+[sub_resource type="VisualShaderNodeFloatOp" id="VisualShaderNodeFloatOp_m2586"]
+default_input_values = [0, 0.0, 1, 0.4]
+operator = 2
+
+[sub_resource type="VisualShaderNodeFloatParameter" id="VisualShaderNodeFloatParameter_1mqmb"]
+parameter_name = "Alpha"
+default_value_enabled = true
+default_value = 1.0
+
+[sub_resource type="VisualShaderNodeTexture2DParameter" id="VisualShaderNodeTexture2DParameter_rsfkv"]
+parameter_name = "Noise_param2"
+
+[resource]
+code = "shader_type canvas_item;
+render_mode blend_mix;
+
+uniform sampler2D Noise_param;
+uniform sampler2D Noise_param2;
+uniform vec4 ColorParameter : source_color = vec4(1.000000, 1.000000, 1.000000, 1.000000);
+uniform float Alpha = 1.0;
+
+
+
+void fragment() {
+	vec4 n_out3p0;
+// Texture2D:3
+	n_out3p0 = texture(Noise_param, UV);
+	float n_out3p4 = n_out3p0.a;
+
+
+	vec4 n_out10p0;
+// Texture2D:10
+	n_out10p0 = texture(Noise_param2, UV);
+	float n_out10p4 = n_out10p0.a;
+
+
+// VectorOp:12
+	vec3 n_out12p0 = vec3(n_out3p0.xyz) * vec3(n_out10p0.xyz);
+
+
+// ColorParameter:4
+	vec4 n_out4p0 = ColorParameter;
+
+
+// VectorOp:6
+	vec3 n_out6p0 = n_out12p0 * vec3(n_out4p0.xyz);
+
+
+// FloatOp:7
+	float n_out7p0 = n_out3p4 * n_out10p4;
+
+
+// FloatParameter:8
+	float n_out8p0 = Alpha;
+
+
+// FloatOp:11
+	float n_out11p0 = n_out7p0 * n_out8p0;
+
+
+// Output:0
+	COLOR.rgb = n_out6p0;
+	COLOR.a = n_out11p0;
+
+
+}
+"
+mode = 1
+flags/light_only = false
+nodes/fragment/0/position = Vector2(1060, 300)
+nodes/fragment/2/node = SubResource("VisualShaderNodeTexture2DParameter_c2aiq")
+nodes/fragment/2/position = Vector2(-840, 180)
+nodes/fragment/3/node = SubResource("VisualShaderNodeTexture_m2586")
+nodes/fragment/3/position = Vector2(-460, 220)
+nodes/fragment/4/node = SubResource("VisualShaderNodeColorParameter_c2aiq")
+nodes/fragment/4/position = Vector2(-840, 1020)
+nodes/fragment/6/node = SubResource("VisualShaderNodeVectorOp_c2aiq")
+nodes/fragment/6/position = Vector2(300, 260)
+nodes/fragment/7/node = SubResource("VisualShaderNodeFloatOp_m2586")
+nodes/fragment/7/position = Vector2(20, 600)
+nodes/fragment/8/node = SubResource("VisualShaderNodeFloatParameter_1mqmb")
+nodes/fragment/8/position = Vector2(-840, 1340)
+nodes/fragment/9/node = SubResource("VisualShaderNodeTexture2DParameter_rsfkv")
+nodes/fragment/9/position = Vector2(-840, 600)
+nodes/fragment/10/node = SubResource("VisualShaderNodeTexture_c2aiq")
+nodes/fragment/10/position = Vector2(-500, 620)
+nodes/fragment/11/node = SubResource("VisualShaderNodeFloatOp_1mqmb")
+nodes/fragment/11/position = Vector2(300, 740)
+nodes/fragment/12/node = SubResource("VisualShaderNodeVectorOp_1q117")
+nodes/fragment/12/position = Vector2(-40, 260)
+nodes/fragment/connections = PackedInt32Array(2, 0, 3, 2, 9, 0, 10, 2, 11, 0, 0, 1, 3, 0, 12, 0, 10, 0, 12, 1, 4, 0, 6, 1, 12, 0, 6, 0, 8, 0, 11, 1, 10, 4, 7, 1, 7, 0, 11, 0, 3, 4, 7, 0, 6, 0, 0, 0)

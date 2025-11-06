@@ -1,0 +1,47 @@
+[gd_resource type="Resource" script_class="PlayerKeybindResource" load_steps=9 format=3 uid="uid://doy6hgi5feeut"]
+
+[ext_resource type="Script" uid="uid://cg2vjrpgmeoim" path="res://menus/main menu/settings/controls/PlayerKeybindResource.gd" id="1_7oyuo"]
+
+[sub_resource type="InputEventKey" id="InputEventKey_jxn4q"]
+device = -1
+keycode = 32
+unicode = 32
+
+[sub_resource type="InputEventKey" id="InputEventKey_pq68r"]
+device = -1
+keycode = 67
+unicode = 99
+
+[sub_resource type="InputEventKey" id="InputEventKey_b2mos"]
+device = -1
+keycode = 83
+unicode = 115
+
+[sub_resource type="InputEventKey" id="InputEventKey_gvv5y"]
+device = -1
+keycode = 65
+unicode = 97
+
+[sub_resource type="InputEventKey" id="InputEventKey_l4axd"]
+device = -1
+keycode = 68
+unicode = 100
+
+[sub_resource type="InputEventKey" id="InputEventKey_xw5xy"]
+device = -1
+keycode = 87
+unicode = 119
+
+[sub_resource type="InputEventKey" id="InputEventKey_enlg8"]
+device = -1
+keycode = 4194305
+
+[resource]
+script = ExtResource("1_7oyuo")
+DEFAULT_MOVE_RIGHT_KEY = SubResource("InputEventKey_l4axd")
+DEFAULT_MOVE_LEFT_KEY = SubResource("InputEventKey_gvv5y")
+DEFAULT_MOVE_UP_KEY = SubResource("InputEventKey_xw5xy")
+DEFAULT_MOVE_DOWN_KEY = SubResource("InputEventKey_b2mos")
+DEFAULT_DASH_KEY = SubResource("InputEventKey_jxn4q")
+DEFAULT_OPTIONS_MENU_KEY = SubResource("InputEventKey_enlg8")
+DEFAULT_INVENTORY_MENU_KEY = SubResource("InputEventKey_pq68r")

@@ -1,0 +1,90 @@
+[gd_scene load_steps=2 format=3 uid="uid://cxvfsnvcnmpvv"]
+
+[ext_resource type="Script" uid="uid://bh2k70nfji2g6" path="res://menus/game menus/notification_popup.gd" id="1_frpui"]
+
+[node name="NotificationPopup" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_frpui")
+
+[node name="PanelContainer" type="PanelContainer" parent="."]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -297.0
+offset_top = -180.0
+offset_right = 297.0
+offset_bottom = 180.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Panel" type="Panel" parent="PanelContainer"]
+layout_mode = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="PanelContainer/Panel"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="PanelContainer/Panel/MarginContainer"]
+layout_mode = 2
+
+[node name="Title" type="Label" parent="PanelContainer/Panel/MarginContainer/VBoxContainer"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 1
+theme_type_variation = &"HeaderLarge"
+text = "Header Text"
+
+[node name="TitleSeparator" type="Control" parent="PanelContainer/Panel/MarginContainer/VBoxContainer"]
+unique_name_in_owner = true
+layout_mode = 2
+
+[node name="ScrollContainer" type="ScrollContainer" parent="PanelContainer/Panel/MarginContainer/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+size_flags_stretch_ratio = 5.0
+
+[node name="RichTextMessage" type="RichTextLabel" parent="PanelContainer/Panel/MarginContainer/VBoxContainer/ScrollContainer"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+text = "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse vestibulum molestie felis nec consequat. Praesent eget lorem at lorem tristique sagittis elementum at lacus. Nullam ac tellus ac est posuere vulputate non nec sapien. Phasellus mattis auctor orci eu rutrum. Aliquam erat volutpat. Morbi sit amet massa sit amet sapien porta gravida. Aenean ullamcorper volutpat arcu, sed varius eros auctor nec. Aenean vel lectus et ligula volutpat ornare lacinia quis justo. Phasellus viverra tellus pellentesque mauris lobortis tempus. In eget enim et orci scelerisque posuere vitae non metus. Duis gravida malesuada urna suscipit ornare. Suspendisse non turpis nunc. In hac habitasse platea dictumst. Quisque sed nulla odio. "
+
+[node name="Separator3" type="Control" parent="PanelContainer/Panel/MarginContainer/VBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="HBoxContainer" type="HBoxContainer" parent="PanelContainer/Panel/MarginContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="Separator" type="Control" parent="PanelContainer/Panel/MarginContainer/VBoxContainer/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="OK_Button" type="Button" parent="PanelContainer/Panel/MarginContainer/VBoxContainer/HBoxContainer"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 8
+text = "OK"
+
+[node name="Separator2" type="Control" parent="PanelContainer/Panel/MarginContainer/VBoxContainer/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="Separator4" type="Control" parent="PanelContainer/Panel/MarginContainer/VBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3

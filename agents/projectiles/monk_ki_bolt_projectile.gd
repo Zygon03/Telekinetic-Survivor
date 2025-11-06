@@ -1,0 +1,2 @@
+class_name MonkKiBoltProjectile
+extends BaseProjectile

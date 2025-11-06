@@ -1,0 +1,18 @@
+[gd_scene load_steps=2 format=3 uid="uid://dpihk0ndwa0kg"]
+
+[ext_resource type="Script" uid="uid://6j606hbs4d67" path="res://agents/gear/base_weapon.gd" id="1_05qk8"]
+
+[node name="BaseWeapon" type="Node2D"]
+script = ExtResource("1_05qk8")
+
+[node name="WeaponSprite" type="Sprite2D" parent="."]
+unique_name_in_owner = true
+
+[node name="CenterMarker" type="Marker2D" parent="."]
+unique_name_in_owner = true
+
+[node name="AttackTimer" type="Timer" parent="."]
+unique_name_in_owner = true
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
+unique_name_in_owner = true
